@@ -49,8 +49,8 @@ jobscout list
 
 ## Guide
 
-**[Download the full guide (PDF)](docs/jobscout-guide.pdf)**, with screenshots of every
-step, or read it page by page:
+**[Read the full guide](docs/README.md)** page by page (a PDF with screenshots of every
+step can be built with `python scripts/build_guide.py`):
 
 | | |
 |---|---|
