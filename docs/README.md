@@ -1,7 +1,7 @@
 # jobscout guide
 
-Each step of the app has its own page. The same material, with pictures of the app,
-is in **[jobscout-guide.pdf](jobscout-guide.pdf)**.
+Each step of the app has its own page. A PDF of the same material, with pictures of the
+app, can be built with `python scripts/build_guide.py` (it is not stored in the repo).
 
 | Step | Page | Covers |
 |---|---|---|
