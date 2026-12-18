@@ -178,7 +178,7 @@ same instructions to Claude for you. It costs a few cents. The key is used for t
 one request and not stored. From the command line:
 
 ```bash
-pip install "jobscout[claude]"
+pip install "jobscout[all] @ git+https://github.com/SAY70/jobscout"
 export ANTHROPIC_API_KEY="sk-ant-..."
 jobscout profile CV.pdf --intent "Assistant professor roles in hydrology. I need H-1B sponsorship."
 ```
