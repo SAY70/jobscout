@@ -55,5 +55,8 @@ upload is stored on the server or visible to other visitors. When the tab closes
 is gone, which is why you download your files.
 
 **Where is the full guide?**
-Click *Download the full guide (PDF)* above, or read the `docs` folder at
-[github.com/SAY70/jobscout](https://github.com/SAY70/jobscout/tree/main/docs).
+Read the `docs` folder at
+[github.com/SAY70/jobscout](https://github.com/SAY70/jobscout/tree/main/docs). A PDF
+version with screenshots can be built with `python scripts/build_guide.py`; when
+`docs/jobscout-guide.pdf` exists, a *Download the full guide (PDF)* button appears
+at the top of this page in the app.
